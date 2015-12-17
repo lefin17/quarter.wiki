@@ -1,0 +1,8 @@
+Plugin count different periods for members of the project in redmine.
+
+The field is 
+Assigned - issues assigned to person and its ends in current period of time
+Closed before - Issue that closed before period starts but the field due_date - is in the period
+Closed - closed or canceled issues and they closed time in the current period
+Canceled - same but only canceled
+Endless - issues where field due_date (due to) is empty 
