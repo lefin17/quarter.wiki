@@ -1,6 +1,7 @@
-Plugin count different periods for members of the project in redmine.
+Plugin calculate quantity of issues in different statuses in different periods of time for members of the current project in redmine.
 
-The fields is 
+The fields is:
+
 **Assigned** - issues assigned to person and its ends in current period of time
 
 **Closed before** - Issue that closed before period starts but the field due_date - is in the period
