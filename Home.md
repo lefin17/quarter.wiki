@@ -1,4 +1,4 @@
-Plugin calculate quantity of issues in different statuses in different periods of time for members of the current project in redmine.
+Plugin calculate quantity of issues in different statuses and different periods of time for members of the current project in redmine.
 
 The fields is:
 
@@ -11,3 +11,5 @@ The fields is:
 **Canceled** - same but only canceled
 
 **Endless** - issues where field due_date (due to) is empty 
+
+**Opened** - the issues witch ends in current period of time, but still not closed.
